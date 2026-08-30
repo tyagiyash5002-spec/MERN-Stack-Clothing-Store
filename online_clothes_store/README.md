@@ -62,9 +62,3 @@ The project was developed as a group assignment and includes both front-end and 
 - AI-based personalized recommendations  
 - Multi-vendor marketplace  
 
-## 📜 License  
-This project is licensed under the **MIT License**.
-
-👥 **Contributors Welcome!** Feel free to fork, contribute, and submit pull requests.  
-
----
